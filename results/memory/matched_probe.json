@@ -1,0 +1,202 @@
+[
+  {
+    "model": "sticky_cue",
+    "seed": 20,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 0.0,
+    "teacher_forced_probe_mode_pair": 0.0,
+    "closed_loop_exact_joint_pair": 0.0
+  },
+  {
+    "model": "sticky_cue",
+    "seed": 21,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 0.0,
+    "teacher_forced_probe_mode_pair": 0.0,
+    "closed_loop_exact_joint_pair": 0.0
+  },
+  {
+    "model": "sticky_cue",
+    "seed": 22,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 0.0,
+    "teacher_forced_probe_mode_pair": 0.0,
+    "closed_loop_exact_joint_pair": 0.0
+  },
+  {
+    "model": "sticky_cue",
+    "seed": 23,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 0.0,
+    "teacher_forced_probe_mode_pair": 0.0,
+    "closed_loop_exact_joint_pair": 0.0
+  },
+  {
+    "model": "sticky_cue",
+    "seed": 24,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 0.0,
+    "teacher_forced_probe_mode_pair": 0.0,
+    "closed_loop_exact_joint_pair": 0.0
+  },
+  {
+    "model": "gru_match",
+    "seed": 20,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 0.0555555559694767,
+    "teacher_forced_probe_mode_pair": 0.9666666388511658,
+    "closed_loop_exact_joint_pair": 0.008333333767950535
+  },
+  {
+    "model": "gru_match",
+    "seed": 21,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 0.03333333507180214,
+    "teacher_forced_probe_mode_pair": 0.9833333492279053,
+    "closed_loop_exact_joint_pair": 0.0027777778450399637
+  },
+  {
+    "model": "gru_match",
+    "seed": 22,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 0.05277777835726738,
+    "teacher_forced_probe_mode_pair": 0.9527778029441833,
+    "closed_loop_exact_joint_pair": 0.0027777778450399637
+  },
+  {
+    "model": "gru_match",
+    "seed": 23,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 0.08611111342906952,
+    "teacher_forced_probe_mode_pair": 0.9472222328186035,
+    "closed_loop_exact_joint_pair": 0.0055555556900799274
+  },
+  {
+    "model": "gru_match",
+    "seed": 24,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 0.04722222313284874,
+    "teacher_forced_probe_mode_pair": 0.9722222089767456,
+    "closed_loop_exact_joint_pair": 0.011111111380159855
+  },
+  {
+    "model": "learned_guard",
+    "seed": 20,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 1.0,
+    "teacher_forced_probe_mode_pair": 1.0,
+    "closed_loop_exact_joint_pair": 1.0
+  },
+  {
+    "model": "learned_guard",
+    "seed": 21,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 1.0,
+    "teacher_forced_probe_mode_pair": 1.0,
+    "closed_loop_exact_joint_pair": 1.0
+  },
+  {
+    "model": "learned_guard",
+    "seed": 22,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 1.0,
+    "teacher_forced_probe_mode_pair": 1.0,
+    "closed_loop_exact_joint_pair": 1.0
+  },
+  {
+    "model": "learned_guard",
+    "seed": 23,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 1.0,
+    "teacher_forced_probe_mode_pair": 1.0,
+    "closed_loop_exact_joint_pair": 1.0
+  },
+  {
+    "model": "learned_guard",
+    "seed": 24,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 1.0,
+    "teacher_forced_probe_mode_pair": 1.0,
+    "closed_loop_exact_joint_pair": 1.0
+  },
+  {
+    "model": "fixed_successor",
+    "seed": 20,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 0.25555557012557983,
+    "teacher_forced_probe_mode_pair": 1.0,
+    "closed_loop_exact_joint_pair": 0.02222222276031971
+  },
+  {
+    "model": "fixed_successor",
+    "seed": 21,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 0.22777777910232544,
+    "teacher_forced_probe_mode_pair": 1.0,
+    "closed_loop_exact_joint_pair": 0.01944444514811039
+  },
+  {
+    "model": "fixed_successor",
+    "seed": 22,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 0.18888889253139496,
+    "teacher_forced_probe_mode_pair": 1.0,
+    "closed_loop_exact_joint_pair": 0.0027777778450399637
+  },
+  {
+    "model": "fixed_successor",
+    "seed": 23,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 0.35555556416511536,
+    "teacher_forced_probe_mode_pair": 1.0,
+    "closed_loop_exact_joint_pair": 0.0833333358168602
+  },
+  {
+    "model": "fixed_successor",
+    "seed": 24,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 0.13333334028720856,
+    "teacher_forced_probe_mode_pair": 1.0,
+    "closed_loop_exact_joint_pair": 0.0
+  },
+  {
+    "model": "generated_successor",
+    "seed": 20,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 0.17499999701976776,
+    "teacher_forced_probe_mode_pair": 1.0,
+    "closed_loop_exact_joint_pair": 0.008333333767950535
+  },
+  {
+    "model": "generated_successor",
+    "seed": 21,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 0.20000000298023224,
+    "teacher_forced_probe_mode_pair": 1.0,
+    "closed_loop_exact_joint_pair": 0.01944444514811039
+  },
+  {
+    "model": "generated_successor",
+    "seed": 22,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 0.14166666567325592,
+    "teacher_forced_probe_mode_pair": 1.0,
+    "closed_loop_exact_joint_pair": 0.03055555559694767
+  },
+  {
+    "model": "generated_successor",
+    "seed": 23,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 0.11666666716337204,
+    "teacher_forced_probe_mode_pair": 1.0,
+    "closed_loop_exact_joint_pair": 0.01666666753590107
+  },
+  {
+    "model": "generated_successor",
+    "seed": 24,
+    "pair_count": 360,
+    "teacher_forced_probe_joint_pair": 0.1388888955116272,
+    "teacher_forced_probe_mode_pair": 1.0,
+    "closed_loop_exact_joint_pair": 0.02222222276031971
+  }
+]

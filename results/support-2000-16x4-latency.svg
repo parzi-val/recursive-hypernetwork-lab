@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="460" font-family="sans-serif" font-size="14">
+<rect width="100%" height="100%" fill="white"/>
+<text x="25" y="30" font-size="18">Hard test MSE by measured CPU latency (µs per batch of 128)</text>
+<path d="M75 380h575" stroke="#dde3e8"/><text x="10" y="385">0.000</text>
+<text x="58" y="410">219</text>
+<path d="M75 316h575" stroke="#dde3e8"/><text x="10" y="321">0.054</text>
+<text x="173" y="410">509</text>
+<path d="M75 252h575" stroke="#dde3e8"/><text x="10" y="257">0.108</text>
+<text x="288" y="410">799</text>
+<path d="M75 188h575" stroke="#dde3e8"/><text x="10" y="193">0.163</text>
+<text x="403" y="410">1088</text>
+<path d="M75 124h575" stroke="#dde3e8"/><text x="10" y="129">0.217</text>
+<text x="518" y="410">1378</text>
+<path d="M75 60h575" stroke="#dde3e8"/><text x="10" y="65">0.271</text>
+<text x="633" y="410">1668</text>
+<polyline points="75.0,248.73351339978254 110.18412727585145,253.86220794700802 146.5224516252498,257.09824353246097" stroke="#4b5361" stroke-dasharray="5 4" fill="none"/>
+<text x="680" y="430">Dashed = Pareto frontier</text>
+<text x="680" y="65" fill="#176b74">● activation   0.1196</text>
+<circle cx="432.5588928099657" cy="238.86169731740566" r="5" fill="#176b74"><title>activation</title></circle>
+<text x="680" y="95" fill="#cc562f">● compute   0.1068</text>
+<circle cx="110.18412727585145" cy="253.86220794700802" r="5" fill="#cc562f"><title>compute</title></circle>
+<text x="680" y="125" fill="#6266ae">● context   0.1053</text>
+<circle cx="170.41505090189372" cy="255.69906630679588" r="5" fill="#6266ae"><title>context</title></circle>
+<text x="680" y="155" fill="#a27819">● dynamic 0   0.2582</text>
+<circle cx="650.0" cy="75.23809523809524" r="5" fill="#a27819"><title>dynamic 0</title></circle>
+<text x="680" y="185" fill="#bb467f">● oneshot   0.1041</text>
+<circle cx="146.5224516252498" cy="257.09824353246097" r="5" fill="#bb467f"><title>oneshot</title></circle>
+<text x="680" y="215" fill="#3273b9">● recurrent   0.1104</text>
+<circle cx="250.40756236090266" cy="249.6495035022915" r="5" fill="#3273b9"><title>recurrent</title></circle>
+<text x="680" y="245" fill="#608639">● recursive   0.1048</text>
+<circle cx="167.3060753623289" cy="256.314959294136" r="5" fill="#608639"><title>recursive</title></circle>
+<text x="680" y="275" fill="#563459">● static   0.1112</text>
+<circle cx="75.0" cy="248.73351339978254" r="5" fill="#563459"><title>static</title></circle>
+</svg>

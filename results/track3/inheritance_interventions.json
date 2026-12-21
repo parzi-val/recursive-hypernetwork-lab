@@ -1,0 +1,2892 @@
+[
+  {
+    "model": "stage_c_fixed",
+    "seed": 0,
+    "clean": {
+      "register": 0.8582356572151184,
+      "payload": 0.1774088591337204,
+      "joint": 0.158203125,
+      "final": 0.09765625,
+      "trajectory": 0.0,
+      "joint_by_step": [
+        0.4453125,
+        0.244140625,
+        0.1875,
+        0.140625,
+        0.12890625,
+        0.109375,
+        0.1328125,
+        0.10546875,
+        0.1015625,
+        0.109375,
+        0.095703125,
+        0.09765625
+      ],
+      "held_edge_joint": 0.125
+    },
+    "interventions": {
+      "frozen_architecture": {
+        "accuracy": {
+          "register": 0.62841796875,
+          "payload": 0.1767578125,
+          "joint": 0.1238606795668602,
+          "final": 0.05078125,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.4453125,
+            0.162109375,
+            0.150390625,
+            0.107421875,
+            0.10546875,
+            0.087890625,
+            0.099609375,
+            0.0703125,
+            0.08203125,
+            0.072265625,
+            0.052734375,
+            0.05078125
+          ],
+          "held_edge_joint": 0.087890625
+        },
+        "final_flip": 0.73828125,
+        "state": [
+          {
+            "computation_rms": 0.7508999705314636,
+            "architecture_rms": 0.43806228041648865,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7349092364311218,
+            "architecture_rms": 0.43806228041648865,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7553623914718628,
+            "architecture_rms": 0.43806228041648865,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7536614537239075,
+            "architecture_rms": 0.43806228041648865,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7553381323814392,
+            "architecture_rms": 0.43806228041648865,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7541261911392212,
+            "architecture_rms": 0.43806228041648865,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7580714821815491,
+            "architecture_rms": 0.43806228041648865,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7563682794570923,
+            "architecture_rms": 0.43806228041648865,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7593684196472168,
+            "architecture_rms": 0.43806228041648865,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7550849914550781,
+            "architecture_rms": 0.43806228041648865,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7555583715438843,
+            "architecture_rms": 0.43806228041648865,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7540647387504578,
+            "architecture_rms": 0.43806228041648865,
+            "finite": true
+          }
+        ]
+      },
+      "architecture_noise": {
+        "accuracy": {
+          "register": 0.85546875,
+          "payload": 0.177734375,
+          "joint": 0.1588541716337204,
+          "final": 0.087890625,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.4453125,
+            0.244140625,
+            0.1875,
+            0.140625,
+            0.12890625,
+            0.109375,
+            0.142578125,
+            0.109375,
+            0.10546875,
+            0.109375,
+            0.095703125,
+            0.087890625
+          ],
+          "held_edge_joint": 0.126953125
+        },
+        "final_flip": 0.052734375,
+        "state": [
+          {
+            "computation_rms": 0.7508999705314636,
+            "architecture_rms": 0.5495696663856506,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7499962449073792,
+            "architecture_rms": 0.5384119749069214,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7689995765686035,
+            "architecture_rms": 0.5428889393806458,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7677953839302063,
+            "architecture_rms": 0.5460701584815979,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7705132365226746,
+            "architecture_rms": 0.5508511066436768,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7685804963111877,
+            "architecture_rms": 0.5542747378349304,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7696085572242737,
+            "architecture_rms": 0.555216908454895,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7684842348098755,
+            "architecture_rms": 0.5563977360725403,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7727553248405457,
+            "architecture_rms": 0.5575030446052551,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7721123695373535,
+            "architecture_rms": 0.550883412361145,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7705439329147339,
+            "architecture_rms": 0.5526292324066162,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.771755039691925,
+            "architecture_rms": 0.5569039583206177,
+            "finite": true
+          }
+        ]
+      },
+      "computation_noise": {
+        "accuracy": {
+          "register": 0.8577473759651184,
+          "payload": 0.17919921875,
+          "joint": 0.1595052033662796,
+          "final": 0.09375,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.4453125,
+            0.244140625,
+            0.1875,
+            0.140625,
+            0.12890625,
+            0.109375,
+            0.130859375,
+            0.111328125,
+            0.109375,
+            0.11328125,
+            0.099609375,
+            0.09375
+          ],
+          "held_edge_joint": 0.126953125
+        },
+        "final_flip": 0.0546875,
+        "state": [
+          {
+            "computation_rms": 0.7508999705314636,
+            "architecture_rms": 0.5495696663856506,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7499962449073792,
+            "architecture_rms": 0.5384119749069214,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7689995765686035,
+            "architecture_rms": 0.5428889393806458,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7677953839302063,
+            "architecture_rms": 0.5460701584815979,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7705132365226746,
+            "architecture_rms": 0.5508511066436768,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7685804963111877,
+            "architecture_rms": 0.5542747378349304,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7708233594894409,
+            "architecture_rms": 0.5551446080207825,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7688583135604858,
+            "architecture_rms": 0.554719090461731,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7728241682052612,
+            "architecture_rms": 0.5557286143302917,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7727264761924744,
+            "architecture_rms": 0.5505995750427246,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7707166075706482,
+            "architecture_rms": 0.5515813231468201,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7711398601531982,
+            "architecture_rms": 0.5565325021743774,
+            "finite": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "stage_c",
+    "seed": 0,
+    "clean": {
+      "register": 0.97412109375,
+      "payload": 0.2000325471162796,
+      "joint": 0.197265625,
+      "final": 0.150390625,
+      "trajectory": 0.0,
+      "joint_by_step": [
+        0.494140625,
+        0.29296875,
+        0.193359375,
+        0.171875,
+        0.1640625,
+        0.13671875,
+        0.158203125,
+        0.13671875,
+        0.158203125,
+        0.169921875,
+        0.140625,
+        0.150390625
+      ],
+      "held_edge_joint": 0.15234375
+    },
+    "interventions": {
+      "frozen_architecture": {
+        "accuracy": {
+          "register": 0.6228840947151184,
+          "payload": 0.1876627653837204,
+          "joint": 0.12744140625,
+          "final": 0.064453125,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.494140625,
+            0.181640625,
+            0.140625,
+            0.109375,
+            0.103515625,
+            0.0859375,
+            0.0859375,
+            0.0625,
+            0.072265625,
+            0.07421875,
+            0.0546875,
+            0.064453125
+          ],
+          "held_edge_joint": 0.115234375
+        },
+        "final_flip": 0.875,
+        "state": [
+          {
+            "computation_rms": 0.7352254986763,
+            "architecture_rms": 0.42624714970588684,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7330037951469421,
+            "architecture_rms": 0.42624714970588684,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.747665524482727,
+            "architecture_rms": 0.42624714970588684,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.750106155872345,
+            "architecture_rms": 0.42624714970588684,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.751813530921936,
+            "architecture_rms": 0.42624714970588684,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.750439465045929,
+            "architecture_rms": 0.42624714970588684,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7562444806098938,
+            "architecture_rms": 0.42624714970588684,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7507568597793579,
+            "architecture_rms": 0.42624714970588684,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7544761300086975,
+            "architecture_rms": 0.42624714970588684,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7534428238868713,
+            "architecture_rms": 0.42624714970588684,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.751337468624115,
+            "architecture_rms": 0.42624714970588684,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7455794215202332,
+            "architecture_rms": 0.42624714970588684,
+            "finite": true
+          }
+        ]
+      },
+      "architecture_noise": {
+        "accuracy": {
+          "register": 0.9724934697151184,
+          "payload": 0.19970703125,
+          "joint": 0.19580078125,
+          "final": 0.140625,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.494140625,
+            0.29296875,
+            0.193359375,
+            0.171875,
+            0.1640625,
+            0.13671875,
+            0.154296875,
+            0.15234375,
+            0.1484375,
+            0.171875,
+            0.12890625,
+            0.140625
+          ],
+          "held_edge_joint": 0.154296875
+        },
+        "final_flip": 0.119140625,
+        "state": [
+          {
+            "computation_rms": 0.7352254986763,
+            "architecture_rms": 0.6462700366973877,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7448717951774597,
+            "architecture_rms": 0.655491292476654,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7588844895362854,
+            "architecture_rms": 0.6748843789100647,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7553990483283997,
+            "architecture_rms": 0.6677650213241577,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7584067583084106,
+            "architecture_rms": 0.667773425579071,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7581568956375122,
+            "architecture_rms": 0.668312668800354,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7628588080406189,
+            "architecture_rms": 0.6728105545043945,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7609819173812866,
+            "architecture_rms": 0.6656025648117065,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7604750990867615,
+            "architecture_rms": 0.6686953902244568,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7584423422813416,
+            "architecture_rms": 0.6745842099189758,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7654836177825928,
+            "architecture_rms": 0.6765455007553101,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7632371187210083,
+            "architecture_rms": 0.6692469716072083,
+            "finite": true
+          }
+        ]
+      },
+      "computation_noise": {
+        "accuracy": {
+          "register": 0.97607421875,
+          "payload": 0.2000325471162796,
+          "joint": 0.197265625,
+          "final": 0.146484375,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.494140625,
+            0.29296875,
+            0.193359375,
+            0.171875,
+            0.1640625,
+            0.13671875,
+            0.15625,
+            0.142578125,
+            0.16015625,
+            0.16796875,
+            0.140625,
+            0.146484375
+          ],
+          "held_edge_joint": 0.15625
+        },
+        "final_flip": 0.0625,
+        "state": [
+          {
+            "computation_rms": 0.7352254986763,
+            "architecture_rms": 0.6462700366973877,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7448717951774597,
+            "architecture_rms": 0.655491292476654,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7588844895362854,
+            "architecture_rms": 0.6748843789100647,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7553990483283997,
+            "architecture_rms": 0.6677650213241577,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7584067583084106,
+            "architecture_rms": 0.667773425579071,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7581568956375122,
+            "architecture_rms": 0.668312668800354,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7641735076904297,
+            "architecture_rms": 0.6734376549720764,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7600128054618835,
+            "architecture_rms": 0.6647157669067383,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7618226408958435,
+            "architecture_rms": 0.6697257161140442,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7591202259063721,
+            "architecture_rms": 0.6724454760551453,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7662968635559082,
+            "architecture_rms": 0.6755660176277161,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7644968032836914,
+            "architecture_rms": 0.6713190078735352,
+            "finite": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "stage_c",
+    "seed": 1,
+    "clean": {
+      "register": 0.9890950322151184,
+      "payload": 0.1564127653837204,
+      "joint": 0.1546223908662796,
+      "final": 0.12890625,
+      "trajectory": 0.0,
+      "joint_by_step": [
+        0.423828125,
+        0.169921875,
+        0.14453125,
+        0.1328125,
+        0.12109375,
+        0.130859375,
+        0.1171875,
+        0.1171875,
+        0.107421875,
+        0.123046875,
+        0.138671875,
+        0.12890625
+      ],
+      "held_edge_joint": 0.138671875
+    },
+    "interventions": {
+      "frozen_architecture": {
+        "accuracy": {
+          "register": 0.8414713740348816,
+          "payload": 0.1471354216337204,
+          "joint": 0.12841796875,
+          "final": 0.103515625,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.423828125,
+            0.099609375,
+            0.134765625,
+            0.123046875,
+            0.095703125,
+            0.09375,
+            0.080078125,
+            0.099609375,
+            0.095703125,
+            0.078125,
+            0.11328125,
+            0.103515625
+          ],
+          "held_edge_joint": 0.1171875
+        },
+        "final_flip": 0.59375,
+        "state": [
+          {
+            "computation_rms": 0.7522504925727844,
+            "architecture_rms": 0.41106051206588745,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7558426856994629,
+            "architecture_rms": 0.41106051206588745,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7717317342758179,
+            "architecture_rms": 0.41106051206588745,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7734826803207397,
+            "architecture_rms": 0.41106051206588745,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7688079476356506,
+            "architecture_rms": 0.41106051206588745,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7691159248352051,
+            "architecture_rms": 0.41106051206588745,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7743771076202393,
+            "architecture_rms": 0.41106051206588745,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7725350260734558,
+            "architecture_rms": 0.41106051206588745,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7753382921218872,
+            "architecture_rms": 0.41106051206588745,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7721187472343445,
+            "architecture_rms": 0.41106051206588745,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7718490362167358,
+            "architecture_rms": 0.41106051206588745,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7697029113769531,
+            "architecture_rms": 0.41106051206588745,
+            "finite": true
+          }
+        ]
+      },
+      "architecture_noise": {
+        "accuracy": {
+          "register": 0.9890950322151184,
+          "payload": 0.1578776091337204,
+          "joint": 0.1560872346162796,
+          "final": 0.123046875,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.423828125,
+            0.169921875,
+            0.14453125,
+            0.1328125,
+            0.12109375,
+            0.130859375,
+            0.126953125,
+            0.12109375,
+            0.107421875,
+            0.130859375,
+            0.140625,
+            0.123046875
+          ],
+          "held_edge_joint": 0.14453125
+        },
+        "final_flip": 0.03125,
+        "state": [
+          {
+            "computation_rms": 0.7522504925727844,
+            "architecture_rms": 0.7042984962463379,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.758715033531189,
+            "architecture_rms": 0.7263201475143433,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7717573046684265,
+            "architecture_rms": 0.7325779795646667,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.772971510887146,
+            "architecture_rms": 0.7326597571372986,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7694010138511658,
+            "architecture_rms": 0.7338923811912537,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7724679112434387,
+            "architecture_rms": 0.7372857928276062,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7787328362464905,
+            "architecture_rms": 0.7397913932800293,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.776347279548645,
+            "architecture_rms": 0.748674750328064,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7764086723327637,
+            "architecture_rms": 0.7418639659881592,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7763234376907349,
+            "architecture_rms": 0.7420006990432739,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7709870934486389,
+            "architecture_rms": 0.7390121817588806,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7695489525794983,
+            "architecture_rms": 0.7429426908493042,
+            "finite": true
+          }
+        ]
+      },
+      "computation_noise": {
+        "accuracy": {
+          "register": 0.9894205927848816,
+          "payload": 0.1580403596162796,
+          "joint": 0.1564127653837204,
+          "final": 0.1328125,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.423828125,
+            0.169921875,
+            0.14453125,
+            0.1328125,
+            0.12109375,
+            0.130859375,
+            0.119140625,
+            0.12890625,
+            0.109375,
+            0.126953125,
+            0.13671875,
+            0.1328125
+          ],
+          "held_edge_joint": 0.142578125
+        },
+        "final_flip": 0.041015625,
+        "state": [
+          {
+            "computation_rms": 0.7522504925727844,
+            "architecture_rms": 0.7042984962463379,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.758715033531189,
+            "architecture_rms": 0.7263201475143433,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7717573046684265,
+            "architecture_rms": 0.7325779795646667,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.772971510887146,
+            "architecture_rms": 0.7326597571372986,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7694010138511658,
+            "architecture_rms": 0.7338923811912537,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7724679112434387,
+            "architecture_rms": 0.7372857928276062,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7791962623596191,
+            "architecture_rms": 0.7399894595146179,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.776486873626709,
+            "architecture_rms": 0.7481386065483093,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7765206098556519,
+            "architecture_rms": 0.7410315871238708,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7761799097061157,
+            "architecture_rms": 0.7419710159301758,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7714067101478577,
+            "architecture_rms": 0.7402057647705078,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7701083421707153,
+            "architecture_rms": 0.7434217929840088,
+            "finite": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "stage_c_fixed",
+    "seed": 1,
+    "clean": {
+      "register": 0.97314453125,
+      "payload": 0.2355143278837204,
+      "joint": 0.23095703125,
+      "final": 0.126953125,
+      "trajectory": 0.005859375,
+      "joint_by_step": [
+        0.5234375,
+        0.357421875,
+        0.29296875,
+        0.240234375,
+        0.232421875,
+        0.193359375,
+        0.1875,
+        0.15625,
+        0.17578125,
+        0.142578125,
+        0.142578125,
+        0.126953125
+      ],
+      "held_edge_joint": 0.22265625
+    },
+    "interventions": {
+      "frozen_architecture": {
+        "accuracy": {
+          "register": 0.6393229365348816,
+          "payload": 0.1819661408662796,
+          "joint": 0.1310221403837204,
+          "final": 0.046875,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.5234375,
+            0.12109375,
+            0.17578125,
+            0.140625,
+            0.1171875,
+            0.1015625,
+            0.078125,
+            0.080078125,
+            0.0703125,
+            0.060546875,
+            0.056640625,
+            0.046875
+          ],
+          "held_edge_joint": 0.123046875
+        },
+        "final_flip": 0.884765625,
+        "state": [
+          {
+            "computation_rms": 0.7388859987258911,
+            "architecture_rms": 0.381641685962677,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7199339866638184,
+            "architecture_rms": 0.381641685962677,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.731076717376709,
+            "architecture_rms": 0.381641685962677,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7381528615951538,
+            "architecture_rms": 0.381641685962677,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7367355227470398,
+            "architecture_rms": 0.381641685962677,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7328131794929504,
+            "architecture_rms": 0.381641685962677,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7329130172729492,
+            "architecture_rms": 0.381641685962677,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7309320569038391,
+            "architecture_rms": 0.381641685962677,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7379512786865234,
+            "architecture_rms": 0.381641685962677,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7320052981376648,
+            "architecture_rms": 0.381641685962677,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7326658368110657,
+            "architecture_rms": 0.381641685962677,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7332237362861633,
+            "architecture_rms": 0.381641685962677,
+            "finite": true
+          }
+        ]
+      },
+      "architecture_noise": {
+        "accuracy": {
+          "register": 0.9724934697151184,
+          "payload": 0.2322591096162796,
+          "joint": 0.2278645783662796,
+          "final": 0.125,
+          "trajectory": 0.005859375,
+          "joint_by_step": [
+            0.5234375,
+            0.357421875,
+            0.29296875,
+            0.240234375,
+            0.232421875,
+            0.193359375,
+            0.177734375,
+            0.142578125,
+            0.173828125,
+            0.138671875,
+            0.13671875,
+            0.125
+          ],
+          "held_edge_joint": 0.21484375
+        },
+        "final_flip": 0.087890625,
+        "state": [
+          {
+            "computation_rms": 0.7388859987258911,
+            "architecture_rms": 0.47833889722824097,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.728655219078064,
+            "architecture_rms": 0.4845457971096039,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7403987646102905,
+            "architecture_rms": 0.49422556161880493,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7389671802520752,
+            "architecture_rms": 0.4948921203613281,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.737122118473053,
+            "architecture_rms": 0.49633949995040894,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7366820573806763,
+            "architecture_rms": 0.49345099925994873,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7363107800483704,
+            "architecture_rms": 0.4964265823364258,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7427018284797668,
+            "architecture_rms": 0.49664902687072754,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7443545460700989,
+            "architecture_rms": 0.49540311098098755,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.740902304649353,
+            "architecture_rms": 0.4962398409843445,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7454107999801636,
+            "architecture_rms": 0.5010384917259216,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7455785870552063,
+            "architecture_rms": 0.5000696182250977,
+            "finite": true
+          }
+        ]
+      },
+      "computation_noise": {
+        "accuracy": {
+          "register": 0.9728190302848816,
+          "payload": 0.2390950471162796,
+          "joint": 0.23486328125,
+          "final": 0.140625,
+          "trajectory": 0.005859375,
+          "joint_by_step": [
+            0.5234375,
+            0.357421875,
+            0.29296875,
+            0.240234375,
+            0.232421875,
+            0.193359375,
+            0.19140625,
+            0.15234375,
+            0.1875,
+            0.15234375,
+            0.154296875,
+            0.140625
+          ],
+          "held_edge_joint": 0.2265625
+        },
+        "final_flip": 0.046875,
+        "state": [
+          {
+            "computation_rms": 0.7388859987258911,
+            "architecture_rms": 0.47833889722824097,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.728655219078064,
+            "architecture_rms": 0.4845457971096039,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7403987646102905,
+            "architecture_rms": 0.49422556161880493,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7389671802520752,
+            "architecture_rms": 0.4948921203613281,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.737122118473053,
+            "architecture_rms": 0.49633949995040894,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7366820573806763,
+            "architecture_rms": 0.49345099925994873,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7385777831077576,
+            "architecture_rms": 0.49623942375183105,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7418960332870483,
+            "architecture_rms": 0.4956851899623871,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7438940405845642,
+            "architecture_rms": 0.4953286051750183,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7397804260253906,
+            "architecture_rms": 0.49619555473327637,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7441717386245728,
+            "architecture_rms": 0.5021421909332275,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7452558279037476,
+            "architecture_rms": 0.49929097294807434,
+            "finite": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "stage_c_fixed",
+    "seed": 2,
+    "clean": {
+      "register": 0.95849609375,
+      "payload": 0.2237955778837204,
+      "joint": 0.2166341096162796,
+      "final": 0.1328125,
+      "trajectory": 0.0,
+      "joint_by_step": [
+        0.501953125,
+        0.37890625,
+        0.25390625,
+        0.212890625,
+        0.21484375,
+        0.14453125,
+        0.16796875,
+        0.138671875,
+        0.15625,
+        0.150390625,
+        0.146484375,
+        0.1328125
+      ],
+      "held_edge_joint": 0.181640625
+    },
+    "interventions": {
+      "frozen_architecture": {
+        "accuracy": {
+          "register": 0.4733072817325592,
+          "payload": 0.1943359375,
+          "joint": 0.1184895858168602,
+          "final": 0.052734375,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.501953125,
+            0.162109375,
+            0.154296875,
+            0.07421875,
+            0.115234375,
+            0.06640625,
+            0.072265625,
+            0.056640625,
+            0.05078125,
+            0.060546875,
+            0.0546875,
+            0.052734375
+          ],
+          "held_edge_joint": 0.0859375
+        },
+        "final_flip": 0.9296875,
+        "state": [
+          {
+            "computation_rms": 0.7533414363861084,
+            "architecture_rms": 0.37678900361061096,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7300342917442322,
+            "architecture_rms": 0.37678900361061096,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7485966086387634,
+            "architecture_rms": 0.37678900361061096,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7412347197532654,
+            "architecture_rms": 0.37678900361061096,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7460721135139465,
+            "architecture_rms": 0.37678900361061096,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7507985830307007,
+            "architecture_rms": 0.37678900361061096,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7520630955696106,
+            "architecture_rms": 0.37678900361061096,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7476608157157898,
+            "architecture_rms": 0.37678900361061096,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.749557614326477,
+            "architecture_rms": 0.37678900361061096,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7493721842765808,
+            "architecture_rms": 0.37678900361061096,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.750991940498352,
+            "architecture_rms": 0.37678900361061096,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7513666152954102,
+            "architecture_rms": 0.37678900361061096,
+            "finite": true
+          }
+        ]
+      },
+      "architecture_noise": {
+        "accuracy": {
+          "register": 0.9593098759651184,
+          "payload": 0.2228190153837204,
+          "joint": 0.2154947966337204,
+          "final": 0.134765625,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.501953125,
+            0.37890625,
+            0.25390625,
+            0.212890625,
+            0.21484375,
+            0.14453125,
+            0.162109375,
+            0.130859375,
+            0.15234375,
+            0.15234375,
+            0.146484375,
+            0.134765625
+          ],
+          "held_edge_joint": 0.17578125
+        },
+        "final_flip": 0.078125,
+        "state": [
+          {
+            "computation_rms": 0.7533414363861084,
+            "architecture_rms": 0.48747777938842773,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7256338000297546,
+            "architecture_rms": 0.47038888931274414,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7380244731903076,
+            "architecture_rms": 0.4809907376766205,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7387641072273254,
+            "architecture_rms": 0.47886112332344055,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7399787902832031,
+            "architecture_rms": 0.4801652729511261,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.740536630153656,
+            "architecture_rms": 0.4804241359233856,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7417678833007812,
+            "architecture_rms": 0.4808879792690277,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.740894079208374,
+            "architecture_rms": 0.4752523601055145,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7438778281211853,
+            "architecture_rms": 0.47726941108703613,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7423790693283081,
+            "architecture_rms": 0.4782171845436096,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7447299361228943,
+            "architecture_rms": 0.47551143169403076,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7408013343811035,
+            "architecture_rms": 0.4775797724723816,
+            "finite": true
+          }
+        ]
+      },
+      "computation_noise": {
+        "accuracy": {
+          "register": 0.9586588740348816,
+          "payload": 0.2239583283662796,
+          "joint": 0.2166341096162796,
+          "final": 0.1328125,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.501953125,
+            0.37890625,
+            0.25390625,
+            0.212890625,
+            0.21484375,
+            0.14453125,
+            0.16796875,
+            0.1328125,
+            0.162109375,
+            0.150390625,
+            0.146484375,
+            0.1328125
+          ],
+          "held_edge_joint": 0.177734375
+        },
+        "final_flip": 0.060546875,
+        "state": [
+          {
+            "computation_rms": 0.7533414363861084,
+            "architecture_rms": 0.48747777938842773,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7256338000297546,
+            "architecture_rms": 0.47038888931274414,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7380244731903076,
+            "architecture_rms": 0.4809907376766205,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7387641072273254,
+            "architecture_rms": 0.47886112332344055,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7399787902832031,
+            "architecture_rms": 0.4801652729511261,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.740536630153656,
+            "architecture_rms": 0.4804241359233856,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7427466511726379,
+            "architecture_rms": 0.4810201823711395,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7425885200500488,
+            "architecture_rms": 0.47674718499183655,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7438937425613403,
+            "architecture_rms": 0.47668975591659546,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7419645190238953,
+            "architecture_rms": 0.47859954833984375,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7458047270774841,
+            "architecture_rms": 0.4771214425563812,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7415701150894165,
+            "architecture_rms": 0.47662854194641113,
+            "finite": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "stage_c",
+    "seed": 2,
+    "clean": {
+      "register": 0.8113606572151184,
+      "payload": 0.1681315153837204,
+      "joint": 0.142578125,
+      "final": 0.09765625,
+      "trajectory": 0.0,
+      "joint_by_step": [
+        0.474609375,
+        0.216796875,
+        0.15625,
+        0.11328125,
+        0.095703125,
+        0.095703125,
+        0.08203125,
+        0.078125,
+        0.09765625,
+        0.103515625,
+        0.099609375,
+        0.09765625
+      ],
+      "held_edge_joint": 0.080078125
+    },
+    "interventions": {
+      "frozen_architecture": {
+        "accuracy": {
+          "register": 0.4690755307674408,
+          "payload": 0.15576171875,
+          "joint": 0.0904947891831398,
+          "final": 0.033203125,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.474609375,
+            0.130859375,
+            0.08203125,
+            0.0703125,
+            0.060546875,
+            0.05859375,
+            0.037109375,
+            0.033203125,
+            0.02734375,
+            0.0390625,
+            0.0390625,
+            0.033203125
+          ],
+          "held_edge_joint": 0.05078125
+        },
+        "final_flip": 0.908203125,
+        "state": [
+          {
+            "computation_rms": 0.7511073350906372,
+            "architecture_rms": 0.41198939085006714,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7669588923454285,
+            "architecture_rms": 0.41198939085006714,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.8072236180305481,
+            "architecture_rms": 0.41198939085006714,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7991794943809509,
+            "architecture_rms": 0.41198939085006714,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.8031404614448547,
+            "architecture_rms": 0.41198939085006714,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.8030250072479248,
+            "architecture_rms": 0.41198939085006714,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.8052528500556946,
+            "architecture_rms": 0.41198939085006714,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.8045850396156311,
+            "architecture_rms": 0.41198939085006714,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.809369683265686,
+            "architecture_rms": 0.41198939085006714,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.8109262585639954,
+            "architecture_rms": 0.41198939085006714,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.8105071187019348,
+            "architecture_rms": 0.41198939085006714,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.8110279440879822,
+            "architecture_rms": 0.41198939085006714,
+            "finite": true
+          }
+        ]
+      },
+      "architecture_noise": {
+        "accuracy": {
+          "register": 0.8092448115348816,
+          "payload": 0.1705729216337204,
+          "joint": 0.1438802033662796,
+          "final": 0.09765625,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.474609375,
+            0.216796875,
+            0.15625,
+            0.11328125,
+            0.095703125,
+            0.095703125,
+            0.08203125,
+            0.080078125,
+            0.099609375,
+            0.107421875,
+            0.107421875,
+            0.09765625
+          ],
+          "held_edge_joint": 0.08203125
+        },
+        "final_flip": 0.072265625,
+        "state": [
+          {
+            "computation_rms": 0.7511073350906372,
+            "architecture_rms": 0.6888650059700012,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.769839346408844,
+            "architecture_rms": 0.7564226388931274,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7961636781692505,
+            "architecture_rms": 0.7765747308731079,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7991509437561035,
+            "architecture_rms": 0.7792614698410034,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7986088395118713,
+            "architecture_rms": 0.7825820446014404,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7917352318763733,
+            "architecture_rms": 0.7783652544021606,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7940027713775635,
+            "architecture_rms": 0.7788296937942505,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7972134351730347,
+            "architecture_rms": 0.78252112865448,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7993863224983215,
+            "architecture_rms": 0.7863628268241882,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.8008597493171692,
+            "architecture_rms": 0.7877883911132812,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.8005602359771729,
+            "architecture_rms": 0.7869016528129578,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7990381121635437,
+            "architecture_rms": 0.7835695147514343,
+            "finite": true
+          }
+        ]
+      },
+      "computation_noise": {
+        "accuracy": {
+          "register": 0.80810546875,
+          "payload": 0.1668294221162796,
+          "joint": 0.1407877653837204,
+          "final": 0.095703125,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.474609375,
+            0.216796875,
+            0.15625,
+            0.11328125,
+            0.095703125,
+            0.095703125,
+            0.076171875,
+            0.078125,
+            0.1015625,
+            0.091796875,
+            0.09375,
+            0.095703125
+          ],
+          "held_edge_joint": 0.080078125
+        },
+        "final_flip": 0.0390625,
+        "state": [
+          {
+            "computation_rms": 0.7511073350906372,
+            "architecture_rms": 0.6888650059700012,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.769839346408844,
+            "architecture_rms": 0.7564226388931274,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7961636781692505,
+            "architecture_rms": 0.7765747308731079,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7991509437561035,
+            "architecture_rms": 0.7792614698410034,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7986088395118713,
+            "architecture_rms": 0.7825820446014404,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7917352318763733,
+            "architecture_rms": 0.7783652544021606,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7946892976760864,
+            "architecture_rms": 0.7787531018257141,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7974450588226318,
+            "architecture_rms": 0.7833266258239746,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7980232834815979,
+            "architecture_rms": 0.7857650518417358,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.8001281023025513,
+            "architecture_rms": 0.7876110672950745,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7989957928657532,
+            "architecture_rms": 0.7862120866775513,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7995696663856506,
+            "architecture_rms": 0.7851905226707458,
+            "finite": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "stage_c",
+    "seed": 3,
+    "clean": {
+      "register": 0.9733073115348816,
+      "payload": 0.23291015625,
+      "joint": 0.2303059846162796,
+      "final": 0.1171875,
+      "trajectory": 0.001953125,
+      "joint_by_step": [
+        0.56640625,
+        0.376953125,
+        0.30078125,
+        0.255859375,
+        0.22265625,
+        0.205078125,
+        0.171875,
+        0.169921875,
+        0.14453125,
+        0.11328125,
+        0.119140625,
+        0.1171875
+      ],
+      "held_edge_joint": 0.1953125
+    },
+    "interventions": {
+      "frozen_architecture": {
+        "accuracy": {
+          "register": 0.4197591245174408,
+          "payload": 0.1858723908662796,
+          "joint": 0.1072591170668602,
+          "final": 0.025390625,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.56640625,
+            0.134765625,
+            0.1484375,
+            0.0546875,
+            0.080078125,
+            0.046875,
+            0.037109375,
+            0.060546875,
+            0.048828125,
+            0.041015625,
+            0.04296875,
+            0.025390625
+          ],
+          "held_edge_joint": 0.072265625
+        },
+        "final_flip": 0.951171875,
+        "state": [
+          {
+            "computation_rms": 0.7188426852226257,
+            "architecture_rms": 0.41992390155792236,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.675294041633606,
+            "architecture_rms": 0.41992390155792236,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6794711351394653,
+            "architecture_rms": 0.41992390155792236,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6778701543807983,
+            "architecture_rms": 0.41992390155792236,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.679985761642456,
+            "architecture_rms": 0.41992390155792236,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6794577240943909,
+            "architecture_rms": 0.41992390155792236,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6781380772590637,
+            "architecture_rms": 0.41992390155792236,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6777026057243347,
+            "architecture_rms": 0.41992390155792236,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6847534775733948,
+            "architecture_rms": 0.41992390155792236,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6797865033149719,
+            "architecture_rms": 0.41992390155792236,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.680133044719696,
+            "architecture_rms": 0.41992390155792236,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.681226909160614,
+            "architecture_rms": 0.41992390155792236,
+            "finite": true
+          }
+        ]
+      },
+      "architecture_noise": {
+        "accuracy": {
+          "register": 0.9733073115348816,
+          "payload": 0.2303059846162796,
+          "joint": 0.2277018278837204,
+          "final": 0.115234375,
+          "trajectory": 0.001953125,
+          "joint_by_step": [
+            0.56640625,
+            0.376953125,
+            0.30078125,
+            0.255859375,
+            0.22265625,
+            0.205078125,
+            0.1640625,
+            0.15234375,
+            0.134765625,
+            0.115234375,
+            0.123046875,
+            0.115234375
+          ],
+          "held_edge_joint": 0.197265625
+        },
+        "final_flip": 0.10546875,
+        "state": [
+          {
+            "computation_rms": 0.7188426852226257,
+            "architecture_rms": 0.6478853821754456,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.674422562122345,
+            "architecture_rms": 0.6837335228919983,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6883618831634521,
+            "architecture_rms": 0.691902756690979,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6857887506484985,
+            "architecture_rms": 0.692874014377594,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6889876127243042,
+            "architecture_rms": 0.698356032371521,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6839210987091064,
+            "architecture_rms": 0.6985907554626465,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6873403787612915,
+            "architecture_rms": 0.699838399887085,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6867757439613342,
+            "architecture_rms": 0.7034985423088074,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6856222748756409,
+            "architecture_rms": 0.7036290764808655,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6872766017913818,
+            "architecture_rms": 0.7095602750778198,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6911492347717285,
+            "architecture_rms": 0.7135398387908936,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6900091767311096,
+            "architecture_rms": 0.706767201423645,
+            "finite": true
+          }
+        ]
+      },
+      "computation_noise": {
+        "accuracy": {
+          "register": 0.9734700322151184,
+          "payload": 0.234375,
+          "joint": 0.2314453125,
+          "final": 0.12109375,
+          "trajectory": 0.001953125,
+          "joint_by_step": [
+            0.56640625,
+            0.376953125,
+            0.30078125,
+            0.255859375,
+            0.22265625,
+            0.205078125,
+            0.1796875,
+            0.169921875,
+            0.14453125,
+            0.115234375,
+            0.119140625,
+            0.12109375
+          ],
+          "held_edge_joint": 0.1953125
+        },
+        "final_flip": 0.0390625,
+        "state": [
+          {
+            "computation_rms": 0.7188426852226257,
+            "architecture_rms": 0.6478853821754456,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.674422562122345,
+            "architecture_rms": 0.6837335228919983,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6883618831634521,
+            "architecture_rms": 0.691902756690979,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6857887506484985,
+            "architecture_rms": 0.692874014377594,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6889876127243042,
+            "architecture_rms": 0.698356032371521,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6839210987091064,
+            "architecture_rms": 0.6985907554626465,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6882457137107849,
+            "architecture_rms": 0.7023901343345642,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6877681016921997,
+            "architecture_rms": 0.7048854231834412,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6867142915725708,
+            "architecture_rms": 0.7037225365638733,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6877143383026123,
+            "architecture_rms": 0.7088719606399536,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6922022700309753,
+            "architecture_rms": 0.7099031209945679,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.6890543699264526,
+            "architecture_rms": 0.7049189209938049,
+            "finite": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "stage_c_fixed",
+    "seed": 3,
+    "clean": {
+      "register": 0.9964192509651184,
+      "payload": 0.20263671875,
+      "joint": 0.2021484375,
+      "final": 0.169921875,
+      "trajectory": 0.0,
+      "joint_by_step": [
+        0.455078125,
+        0.287109375,
+        0.240234375,
+        0.208984375,
+        0.1953125,
+        0.19140625,
+        0.150390625,
+        0.125,
+        0.123046875,
+        0.140625,
+        0.138671875,
+        0.169921875
+      ],
+      "held_edge_joint": 0.169921875
+    },
+    "interventions": {
+      "frozen_architecture": {
+        "accuracy": {
+          "register": 0.3712565004825592,
+          "payload": 0.15966796875,
+          "joint": 0.0843098983168602,
+          "final": 0.03125,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.455078125,
+            0.072265625,
+            0.103515625,
+            0.05078125,
+            0.06640625,
+            0.033203125,
+            0.046875,
+            0.04296875,
+            0.03515625,
+            0.029296875,
+            0.044921875,
+            0.03125
+          ],
+          "held_edge_joint": 0.056640625
+        },
+        "final_flip": 0.97265625,
+        "state": [
+          {
+            "computation_rms": 0.7446509003639221,
+            "architecture_rms": 0.4044480621814728,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7010418176651001,
+            "architecture_rms": 0.4044480621814728,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7259824872016907,
+            "architecture_rms": 0.4044480621814728,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7210378050804138,
+            "architecture_rms": 0.4044480621814728,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7240376472473145,
+            "architecture_rms": 0.4044480621814728,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7254853248596191,
+            "architecture_rms": 0.4044480621814728,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.725368320941925,
+            "architecture_rms": 0.4044480621814728,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7274910807609558,
+            "architecture_rms": 0.4044480621814728,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7237593531608582,
+            "architecture_rms": 0.4044480621814728,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7239441275596619,
+            "architecture_rms": 0.4044480621814728,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7194750308990479,
+            "architecture_rms": 0.4044480621814728,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7242733240127563,
+            "architecture_rms": 0.4044480621814728,
+            "finite": true
+          }
+        ]
+      },
+      "architecture_noise": {
+        "accuracy": {
+          "register": 0.9964192509651184,
+          "payload": 0.20166015625,
+          "joint": 0.201171875,
+          "final": 0.162109375,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.455078125,
+            0.287109375,
+            0.240234375,
+            0.208984375,
+            0.1953125,
+            0.19140625,
+            0.146484375,
+            0.125,
+            0.123046875,
+            0.14453125,
+            0.134765625,
+            0.162109375
+          ],
+          "held_edge_joint": 0.169921875
+        },
+        "final_flip": 0.0859375,
+        "state": [
+          {
+            "computation_rms": 0.7446509003639221,
+            "architecture_rms": 0.5853589177131653,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7148889899253845,
+            "architecture_rms": 0.5815606117248535,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7319286465644836,
+            "architecture_rms": 0.591077446937561,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7296520471572876,
+            "architecture_rms": 0.5832784175872803,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7298262715339661,
+            "architecture_rms": 0.5864518284797668,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7338079810142517,
+            "architecture_rms": 0.577730119228363,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7316721677780151,
+            "architecture_rms": 0.586026668548584,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7362024188041687,
+            "architecture_rms": 0.5798984169960022,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.733635663986206,
+            "architecture_rms": 0.5834977626800537,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7349001169204712,
+            "architecture_rms": 0.5830164551734924,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7357409596443176,
+            "architecture_rms": 0.5845474004745483,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7323748469352722,
+            "architecture_rms": 0.5841096043586731,
+            "finite": true
+          }
+        ]
+      },
+      "computation_noise": {
+        "accuracy": {
+          "register": 0.9967448115348816,
+          "payload": 0.2023112028837204,
+          "joint": 0.2019856721162796,
+          "final": 0.166015625,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.455078125,
+            0.287109375,
+            0.240234375,
+            0.208984375,
+            0.1953125,
+            0.19140625,
+            0.1484375,
+            0.12890625,
+            0.125,
+            0.13671875,
+            0.140625,
+            0.166015625
+          ],
+          "held_edge_joint": 0.16796875
+        },
+        "final_flip": 0.060546875,
+        "state": [
+          {
+            "computation_rms": 0.7446509003639221,
+            "architecture_rms": 0.5853589177131653,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7148889899253845,
+            "architecture_rms": 0.5815606117248535,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7319286465644836,
+            "architecture_rms": 0.591077446937561,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7296520471572876,
+            "architecture_rms": 0.5832784175872803,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7298262715339661,
+            "architecture_rms": 0.5864518284797668,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7338079810142517,
+            "architecture_rms": 0.577730119228363,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7324063777923584,
+            "architecture_rms": 0.5870451927185059,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7373889088630676,
+            "architecture_rms": 0.5795301198959351,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7339712381362915,
+            "architecture_rms": 0.5826178193092346,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7346348762512207,
+            "architecture_rms": 0.5841518640518188,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7359463572502136,
+            "architecture_rms": 0.5833002924919128,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.732880175113678,
+            "architecture_rms": 0.584330677986145,
+            "finite": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "stage_c_fixed",
+    "seed": 4,
+    "clean": {
+      "register": 0.76904296875,
+      "payload": 0.2682291567325592,
+      "joint": 0.2176106721162796,
+      "final": 0.111328125,
+      "trajectory": 0.001953125,
+      "joint_by_step": [
+        0.6015625,
+        0.373046875,
+        0.263671875,
+        0.234375,
+        0.19921875,
+        0.1796875,
+        0.15234375,
+        0.126953125,
+        0.126953125,
+        0.12890625,
+        0.11328125,
+        0.111328125
+      ],
+      "held_edge_joint": 0.193359375
+    },
+    "interventions": {
+      "frozen_architecture": {
+        "accuracy": {
+          "register": 0.4923502504825592,
+          "payload": 0.2194010466337204,
+          "joint": 0.1334635466337204,
+          "final": 0.05078125,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.6015625,
+            0.2109375,
+            0.154296875,
+            0.12109375,
+            0.095703125,
+            0.078125,
+            0.072265625,
+            0.0625,
+            0.05078125,
+            0.052734375,
+            0.05078125,
+            0.05078125
+          ],
+          "held_edge_joint": 0.1015625
+        },
+        "final_flip": 0.91796875,
+        "state": [
+          {
+            "computation_rms": 0.7397743463516235,
+            "architecture_rms": 0.384794145822525,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7019141316413879,
+            "architecture_rms": 0.384794145822525,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7158189415931702,
+            "architecture_rms": 0.384794145822525,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7040590047836304,
+            "architecture_rms": 0.384794145822525,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.71137535572052,
+            "architecture_rms": 0.384794145822525,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7067097425460815,
+            "architecture_rms": 0.384794145822525,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7113691568374634,
+            "architecture_rms": 0.384794145822525,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.714262068271637,
+            "architecture_rms": 0.384794145822525,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7091339826583862,
+            "architecture_rms": 0.384794145822525,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7058433890342712,
+            "architecture_rms": 0.384794145822525,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7030205726623535,
+            "architecture_rms": 0.384794145822525,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7087430357933044,
+            "architecture_rms": 0.384794145822525,
+            "finite": true
+          }
+        ]
+      },
+      "architecture_noise": {
+        "accuracy": {
+          "register": 0.767578125,
+          "payload": 0.2672525942325592,
+          "joint": 0.2185872346162796,
+          "final": 0.111328125,
+          "trajectory": 0.001953125,
+          "joint_by_step": [
+            0.6015625,
+            0.373046875,
+            0.263671875,
+            0.234375,
+            0.19921875,
+            0.1796875,
+            0.16015625,
+            0.125,
+            0.12890625,
+            0.1328125,
+            0.11328125,
+            0.111328125
+          ],
+          "held_edge_joint": 0.189453125
+        },
+        "final_flip": 0.076171875,
+        "state": [
+          {
+            "computation_rms": 0.7397743463516235,
+            "architecture_rms": 0.5334200859069824,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7151875495910645,
+            "architecture_rms": 0.545890748500824,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7294371724128723,
+            "architecture_rms": 0.5508226752281189,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7311808466911316,
+            "architecture_rms": 0.5593564510345459,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7340214252471924,
+            "architecture_rms": 0.5605292320251465,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7319157719612122,
+            "architecture_rms": 0.5627554059028625,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7331084609031677,
+            "architecture_rms": 0.5601958632469177,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7325640916824341,
+            "architecture_rms": 0.5646664500236511,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7287150621414185,
+            "architecture_rms": 0.561255693435669,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7306652665138245,
+            "architecture_rms": 0.5595507621765137,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7298417687416077,
+            "architecture_rms": 0.5611385703086853,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7332198619842529,
+            "architecture_rms": 0.5558487772941589,
+            "finite": true
+          }
+        ]
+      },
+      "computation_noise": {
+        "accuracy": {
+          "register": 0.7692057490348816,
+          "payload": 0.2683919370174408,
+          "joint": 0.2176106721162796,
+          "final": 0.109375,
+          "trajectory": 0.001953125,
+          "joint_by_step": [
+            0.6015625,
+            0.373046875,
+            0.263671875,
+            0.234375,
+            0.19921875,
+            0.1796875,
+            0.150390625,
+            0.123046875,
+            0.12890625,
+            0.134765625,
+            0.11328125,
+            0.109375
+          ],
+          "held_edge_joint": 0.193359375
+        },
+        "final_flip": 0.0390625,
+        "state": [
+          {
+            "computation_rms": 0.7397743463516235,
+            "architecture_rms": 0.5334200859069824,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7151875495910645,
+            "architecture_rms": 0.545890748500824,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7294371724128723,
+            "architecture_rms": 0.5508226752281189,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7311808466911316,
+            "architecture_rms": 0.5593564510345459,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7340214252471924,
+            "architecture_rms": 0.5605292320251465,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7319157719612122,
+            "architecture_rms": 0.5627554059028625,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.73381108045578,
+            "architecture_rms": 0.5605570673942566,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7331308126449585,
+            "architecture_rms": 0.5652452707290649,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7300945520401001,
+            "architecture_rms": 0.5612902641296387,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7310435175895691,
+            "architecture_rms": 0.5597996115684509,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7302455306053162,
+            "architecture_rms": 0.5622494220733643,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7326638102531433,
+            "architecture_rms": 0.5557563304901123,
+            "finite": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "model": "stage_c",
+    "seed": 4,
+    "clean": {
+      "register": 0.9339192509651184,
+      "payload": 0.22216796875,
+      "joint": 0.2109375,
+      "final": 0.123046875,
+      "trajectory": 0.0,
+      "joint_by_step": [
+        0.490234375,
+        0.33984375,
+        0.240234375,
+        0.21484375,
+        0.19140625,
+        0.16796875,
+        0.16015625,
+        0.146484375,
+        0.15625,
+        0.158203125,
+        0.142578125,
+        0.123046875
+      ],
+      "held_edge_joint": 0.19140625
+    },
+    "interventions": {
+      "frozen_architecture": {
+        "accuracy": {
+          "register": 0.6246744990348816,
+          "payload": 0.1754557341337204,
+          "joint": 0.1282552033662796,
+          "final": 0.048828125,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.490234375,
+            0.197265625,
+            0.15625,
+            0.095703125,
+            0.109375,
+            0.083984375,
+            0.07421875,
+            0.064453125,
+            0.08203125,
+            0.076171875,
+            0.060546875,
+            0.048828125
+          ],
+          "held_edge_joint": 0.091796875
+        },
+        "final_flip": 0.861328125,
+        "state": [
+          {
+            "computation_rms": 0.7489742040634155,
+            "architecture_rms": 0.470663458108902,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7203713655471802,
+            "architecture_rms": 0.470663458108902,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7458730936050415,
+            "architecture_rms": 0.470663458108902,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7419005036354065,
+            "architecture_rms": 0.470663458108902,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7481212019920349,
+            "architecture_rms": 0.470663458108902,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7394604086875916,
+            "architecture_rms": 0.470663458108902,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.745311439037323,
+            "architecture_rms": 0.470663458108902,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7417024374008179,
+            "architecture_rms": 0.470663458108902,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7404486536979675,
+            "architecture_rms": 0.470663458108902,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7408128380775452,
+            "architecture_rms": 0.470663458108902,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7472600340843201,
+            "architecture_rms": 0.470663458108902,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7438030242919922,
+            "architecture_rms": 0.470663458108902,
+            "finite": true
+          }
+        ]
+      },
+      "architecture_noise": {
+        "accuracy": {
+          "register": 0.9318034052848816,
+          "payload": 0.2208658903837204,
+          "joint": 0.20947265625,
+          "final": 0.12109375,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.490234375,
+            0.33984375,
+            0.240234375,
+            0.21484375,
+            0.19140625,
+            0.16796875,
+            0.16015625,
+            0.14453125,
+            0.15234375,
+            0.154296875,
+            0.13671875,
+            0.12109375
+          ],
+          "held_edge_joint": 0.185546875
+        },
+        "final_flip": 0.02734375,
+        "state": [
+          {
+            "computation_rms": 0.7489742040634155,
+            "architecture_rms": 0.7637429237365723,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7207741141319275,
+            "architecture_rms": 0.8333339691162109,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7490834593772888,
+            "architecture_rms": 0.8474673628807068,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7455052733421326,
+            "architecture_rms": 0.8487085700035095,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7522633671760559,
+            "architecture_rms": 0.8491974472999573,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7467441558837891,
+            "architecture_rms": 0.8430850505828857,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7492832541465759,
+            "architecture_rms": 0.8461611270904541,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7480859160423279,
+            "architecture_rms": 0.8477652072906494,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7495332956314087,
+            "architecture_rms": 0.8494950532913208,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7465997934341431,
+            "architecture_rms": 0.843425989151001,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7508327960968018,
+            "architecture_rms": 0.8437601923942566,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7503856420516968,
+            "architecture_rms": 0.842742383480072,
+            "finite": true
+          }
+        ]
+      },
+      "computation_noise": {
+        "accuracy": {
+          "register": 0.9347330927848816,
+          "payload": 0.2220052033662796,
+          "joint": 0.2102864533662796,
+          "final": 0.123046875,
+          "trajectory": 0.0,
+          "joint_by_step": [
+            0.490234375,
+            0.33984375,
+            0.240234375,
+            0.21484375,
+            0.19140625,
+            0.16796875,
+            0.15234375,
+            0.146484375,
+            0.16015625,
+            0.15625,
+            0.140625,
+            0.123046875
+          ],
+          "held_edge_joint": 0.193359375
+        },
+        "final_flip": 0.029296875,
+        "state": [
+          {
+            "computation_rms": 0.7489742040634155,
+            "architecture_rms": 0.7637429237365723,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7207741141319275,
+            "architecture_rms": 0.8333339691162109,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7490834593772888,
+            "architecture_rms": 0.8474673628807068,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7455052733421326,
+            "architecture_rms": 0.8487085700035095,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7522633671760559,
+            "architecture_rms": 0.8491974472999573,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7467441558837891,
+            "architecture_rms": 0.8430850505828857,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7498356699943542,
+            "architecture_rms": 0.8472929000854492,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7483407855033875,
+            "architecture_rms": 0.8479812145233154,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7492820620536804,
+            "architecture_rms": 0.8494549989700317,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7476174235343933,
+            "architecture_rms": 0.8443748354911804,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7506913542747498,
+            "architecture_rms": 0.8438167572021484,
+            "finite": true
+          },
+          {
+            "computation_rms": 0.7506399750709534,
+            "architecture_rms": 0.8436287045478821,
+            "finite": true
+          }
+        ]
+      }
+    }
+  }
+]

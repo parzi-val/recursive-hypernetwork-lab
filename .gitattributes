@@ -1,0 +1,3 @@
+# Keep exact bytes across checkouts for the frozen experiment hashes.
+* -text
+*.csv whitespace=cr-at-eol

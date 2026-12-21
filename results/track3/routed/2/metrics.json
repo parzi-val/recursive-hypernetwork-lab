@@ -1,0 +1,373 @@
+{
+  "model": "routed",
+  "seed": 2,
+  "seconds": 1.0316135419998318,
+  "best_step": 800,
+  "validation": 1.0181483030319214,
+  "curve": [
+    {
+      "step": 100,
+      "validation": 1.953765869140625,
+      "train_loss": 1.9635610580444336
+    },
+    {
+      "step": 200,
+      "validation": 1.7936550378799438,
+      "train_loss": 1.7841763496398926
+    },
+    {
+      "step": 300,
+      "validation": 1.6415190696716309,
+      "train_loss": 1.650810956954956
+    },
+    {
+      "step": 400,
+      "validation": 1.4987094402313232,
+      "train_loss": 1.510814905166626
+    },
+    {
+      "step": 500,
+      "validation": 1.3644686937332153,
+      "train_loss": 1.3711469173431396
+    },
+    {
+      "step": 600,
+      "validation": 1.239456295967102,
+      "train_loss": 1.2493579387664795
+    },
+    {
+      "step": 700,
+      "validation": 1.124625563621521,
+      "train_loss": 1.1238760948181152
+    },
+    {
+      "step": 800,
+      "validation": 1.0181483030319214,
+      "train_loss": 1.039180040359497
+    }
+  ],
+  "parameters": 1088,
+  "matrix_flops_per_step": 512,
+  "matrix_flops_initial": 0,
+  "temporary_parameters_per_step": 0,
+  "temporary_parameters_initial": 0,
+  "splits": {
+    "iid4": {
+      "teacher_forced": {
+        "register": 1.0,
+        "payload": 1.0,
+        "joint": 1.0,
+        "final": 1.0,
+        "trajectory": 1.0,
+        "joint_by_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "loss": 1.0243260860443115
+      },
+      "closed_loop": {
+        "register": 1.0,
+        "payload": 1.0,
+        "joint": 1.0,
+        "final": 1.0,
+        "trajectory": 1.0,
+        "joint_by_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "state_rms_by_step": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "state_finite": true,
+      "perturbation": {}
+    },
+    "held4": {
+      "teacher_forced": {
+        "register": 1.0,
+        "payload": 1.0,
+        "joint": 1.0,
+        "final": 1.0,
+        "trajectory": 1.0,
+        "joint_by_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "held_edge_joint": 1.0,
+        "loss": 1.0245457887649536
+      },
+      "closed_loop": {
+        "register": 1.0,
+        "payload": 1.0,
+        "joint": 1.0,
+        "final": 1.0,
+        "trajectory": 1.0,
+        "joint_by_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "held_edge_joint": 1.0
+      },
+      "state_rms_by_step": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "state_finite": true,
+      "perturbation": {}
+    },
+    "iid8": {
+      "teacher_forced": {
+        "register": 1.0,
+        "payload": 1.0,
+        "joint": 1.0,
+        "final": 1.0,
+        "trajectory": 1.0,
+        "joint_by_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "loss": 1.0237380266189575
+      },
+      "closed_loop": {
+        "register": 1.0,
+        "payload": 1.0,
+        "joint": 1.0,
+        "final": 1.0,
+        "trajectory": 1.0,
+        "joint_by_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "state_rms_by_step": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "state_finite": true,
+      "perturbation": {}
+    },
+    "iid12": {
+      "teacher_forced": {
+        "register": 1.0,
+        "payload": 1.0,
+        "joint": 1.0,
+        "final": 1.0,
+        "trajectory": 1.0,
+        "joint_by_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "loss": 1.0231295824050903
+      },
+      "closed_loop": {
+        "register": 1.0,
+        "payload": 1.0,
+        "joint": 1.0,
+        "final": 1.0,
+        "trajectory": 1.0,
+        "joint_by_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "state_rms_by_step": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "state_finite": true,
+      "perturbation": {
+        "0.0": {
+          "final": 1.0,
+          "final_flip": 0.0,
+          "rms_by_step": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "finite": true
+        },
+        "0.05": {
+          "final": 1.0,
+          "final_flip": 0.0,
+          "rms_by_step": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "finite": true
+        },
+        "0.15": {
+          "final": 1.0,
+          "final_flip": 0.0,
+          "rms_by_step": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "finite": true
+        }
+      }
+    },
+    "held12": {
+      "teacher_forced": {
+        "register": 1.0,
+        "payload": 1.0,
+        "joint": 1.0,
+        "final": 1.0,
+        "trajectory": 1.0,
+        "joint_by_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "held_edge_joint": 1.0,
+        "loss": 1.0204956531524658
+      },
+      "closed_loop": {
+        "register": 1.0,
+        "payload": 1.0,
+        "joint": 1.0,
+        "final": 1.0,
+        "trajectory": 1.0,
+        "joint_by_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "held_edge_joint": 1.0
+      },
+      "state_rms_by_step": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "state_finite": true,
+      "perturbation": {}
+    }
+  },
+  "guard_counterfactual": {
+    "paired_accuracy": 1.0,
+    "count": 256
+  },
+  "latency": {
+    "iid4_batch1_us": 205.64551232382655,
+    "iid4_batch128_us": 412.04149601981044,
+    "iid12_batch1_us": 525.0624963082373,
+    "iid12_batch128_us": 1093.5000027529895
+  }
+}

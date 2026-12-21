@@ -1,0 +1,121 @@
+{
+  "track": "support",
+  "seed": 14,
+  "model": "recurrent",
+  "encoding": "raw",
+  "best_step": 1900,
+  "validation_mse": 0.10474295169115067,
+  "test_mse": {
+    "all": 0.10639302432537079,
+    "affine": 0.024295348674058914,
+    "cubic": 0.11798731982707977,
+    "sine": 0.2389073222875595,
+    "hinges": 0.04438213258981705
+  },
+  "parameters_stored": 22663,
+  "parameters_terminal_loss_can_reach": 22351,
+  "matrix_flops_per_query": 191696.0,
+  "seconds": 4.248994083958678,
+  "curve": [
+    {
+      "step": 100,
+      "batch_mse": 0.30884239077568054,
+      "validation_mse": 0.32194608449935913
+    },
+    {
+      "step": 200,
+      "batch_mse": 0.26982447504997253,
+      "validation_mse": 0.3288745582103729
+    },
+    {
+      "step": 300,
+      "batch_mse": 0.3553728461265564,
+      "validation_mse": 0.3230079710483551
+    },
+    {
+      "step": 400,
+      "batch_mse": 0.35198891162872314,
+      "validation_mse": 0.32184574007987976
+    },
+    {
+      "step": 500,
+      "batch_mse": 0.37249037623405457,
+      "validation_mse": 0.32304447889328003
+    },
+    {
+      "step": 600,
+      "batch_mse": 0.24488693475723267,
+      "validation_mse": 0.32080793380737305
+    },
+    {
+      "step": 700,
+      "batch_mse": 0.2621476352214813,
+      "validation_mse": 0.3146512806415558
+    },
+    {
+      "step": 800,
+      "batch_mse": 0.2108098268508911,
+      "validation_mse": 0.25712040066719055
+    },
+    {
+      "step": 900,
+      "batch_mse": 0.1809442788362503,
+      "validation_mse": 0.13996268808841705
+    },
+    {
+      "step": 1000,
+      "batch_mse": 0.16473355889320374,
+      "validation_mse": 0.12978367507457733
+    },
+    {
+      "step": 1100,
+      "batch_mse": 0.09694523364305496,
+      "validation_mse": 0.1150180846452713
+    },
+    {
+      "step": 1200,
+      "batch_mse": 0.12435751408338547,
+      "validation_mse": 0.10945113003253937
+    },
+    {
+      "step": 1300,
+      "batch_mse": 0.12869831919670105,
+      "validation_mse": 0.12229125946760178
+    },
+    {
+      "step": 1400,
+      "batch_mse": 0.11567702889442444,
+      "validation_mse": 0.11225278675556183
+    },
+    {
+      "step": 1500,
+      "batch_mse": 0.09161457419395447,
+      "validation_mse": 0.10572915524244308
+    },
+    {
+      "step": 1600,
+      "batch_mse": 0.11377371102571487,
+      "validation_mse": 0.10859247297048569
+    },
+    {
+      "step": 1700,
+      "batch_mse": 0.1144540011882782,
+      "validation_mse": 0.10596837103366852
+    },
+    {
+      "step": 1800,
+      "batch_mse": 0.14052020013332367,
+      "validation_mse": 0.10786402970552444
+    },
+    {
+      "step": 1900,
+      "batch_mse": 0.08630995452404022,
+      "validation_mse": 0.10474295169115067
+    },
+    {
+      "step": 2000,
+      "batch_mse": 0.1295643448829651,
+      "validation_mse": 0.10762472450733185
+    }
+  ]
+}

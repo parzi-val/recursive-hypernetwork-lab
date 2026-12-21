@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="910" height="460" font-family="sans-serif" font-size="14">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="24">activation    identity / tanh / ReLU / sine    (left to right, %)</text>
+<text x="20" y="52">affine</text>
+<rect x="100" y="37" width="375.077115702009" height="18" fill="#176b74"/>
+<text x="640" y="52" fill="#176b74">72.1</text>
+<rect x="475.077115702009" y="37" width="67.47481645893802" height="18" fill="#cc562f"/>
+<text x="705" y="52" fill="#cc562f">13.0</text>
+<rect x="542.551932160947" y="37" width="15.80331227590917" height="18" fill="#6266ae"/>
+<text x="770" y="52" fill="#6266ae">3.0</text>
+<rect x="558.3552444368562" y="37" width="61.64475556314382" height="18" fill="#a27819"/>
+<text x="835" y="52" fill="#a27819">11.9</text>
+<text x="20" y="80">cubic</text>
+<rect x="100" y="65" width="365.923706350121" height="18" fill="#176b74"/>
+<text x="640" y="80" fill="#176b74">70.4</text>
+<rect x="465.923706350121" y="65" width="75.6897545234528" height="18" fill="#cc562f"/>
+<text x="705" y="80" fill="#cc562f">14.6</text>
+<rect x="541.6134608735738" y="65" width="15.131958050017287" height="18" fill="#6266ae"/>
+<text x="770" y="80" fill="#6266ae">2.9</text>
+<rect x="556.745418923591" y="65" width="63.2545810764089" height="18" fill="#a27819"/>
+<text x="835" y="80" fill="#a27819">12.2</text>
+<text x="20" y="108">sine</text>
+<rect x="100" y="93" width="388.3970866548145" height="18" fill="#176b74"/>
+<text x="640" y="108" fill="#176b74">74.7</text>
+<rect x="488.3970866548145" y="93" width="58.48024316109422" height="18" fill="#cc562f"/>
+<text x="705" y="108" fill="#cc562f">11.2</text>
+<rect x="546.8773298159088" y="93" width="7.365945976945575" height="18" fill="#6266ae"/>
+<text x="770" y="108" fill="#6266ae">1.4</text>
+<rect x="554.2432757928543" y="93" width="65.75672420714572" height="18" fill="#a27819"/>
+<text x="835" y="108" fill="#a27819">12.6</text>
+<text x="20" y="136">hinges</text>
+<rect x="100" y="121" width="356.55274888558694" height="18" fill="#176b74"/>
+<text x="640" y="136" fill="#176b74">68.6</text>
+<rect x="456.55274888558694" y="121" width="75.66121842496285" height="18" fill="#cc562f"/>
+<text x="705" y="136" fill="#cc562f">14.6</text>
+<rect x="532.2139673105498" y="121" width="25.14115898959881" height="18" fill="#6266ae"/>
+<text x="770" y="136" fill="#6266ae">4.8</text>
+<rect x="557.3551263001486" y="121" width="62.64487369985141" height="18" fill="#a27819"/>
+<text x="835" y="136" fill="#a27819">12.0</text>
+<text x="20" y="174">width    4 / 8 / 16    (left to right, %)</text>
+<text x="20" y="202">affine</text>
+<rect x="100" y="187" width="38.85720789937966" height="18" fill="#176b74"/>
+<text x="640" y="202" fill="#176b74">7.5</text>
+<rect x="138.85720789937966" y="187" width="114.73678219793979" height="18" fill="#cc562f"/>
+<text x="705" y="202" fill="#cc562f">22.1</text>
+<rect x="253.59399009731945" y="187" width="366.4060099026806" height="18" fill="#6266ae"/>
+<text x="770" y="202" fill="#6266ae">70.5</text>
+<text x="20" y="230">cubic</text>
+<rect x="100" y="215" width="43.95758902846606" height="18" fill="#176b74"/>
+<text x="640" y="230" fill="#176b74">8.5</text>
+<rect x="143.95758902846606" y="215" width="111.43713264953325" height="18" fill="#cc562f"/>
+<text x="705" y="230" fill="#cc562f">21.4</text>
+<rect x="255.3947216779993" y="215" width="364.6052783220007" height="18" fill="#6266ae"/>
+<text x="770" y="230" fill="#6266ae">70.1</text>
+<text x="20" y="258">sine</text>
+<rect x="100" y="243" width="32.23719676549865" height="18" fill="#176b74"/>
+<text x="640" y="258" fill="#176b74">6.2</text>
+<rect x="132.23719676549865" y="243" width="112.96438607558639" height="18" fill="#cc562f"/>
+<text x="705" y="258" fill="#cc562f">21.7</text>
+<rect x="245.20158284108504" y="243" width="374.79841715891496" height="18" fill="#6266ae"/>
+<text x="770" y="258" fill="#6266ae">72.1</text>
+<text x="20" y="286">hinges</text>
+<rect x="100" y="271" width="43.98216939078752" height="18" fill="#176b74"/>
+<text x="640" y="286" fill="#176b74">8.5</text>
+<rect x="143.98216939078753" y="271" width="110.78751857355127" height="18" fill="#cc562f"/>
+<text x="705" y="286" fill="#cc562f">21.3</text>
+<rect x="254.7696879643388" y="271" width="365.2303120356612" height="18" fill="#6266ae"/>
+<text x="770" y="286" fill="#6266ae">70.2</text>
+<text x="20" y="324">depth    1 / 2 / 3 / 4    (left to right, %)</text>
+<text x="20" y="352">affine</text>
+<rect x="100" y="337" width="73.6328125" height="18" fill="#176b74"/>
+<text x="640" y="352" fill="#176b74">14.2</text>
+<rect x="173.6328125" y="337" width="22.0390625" height="18" fill="#cc562f"/>
+<text x="705" y="352" fill="#cc562f">4.2</text>
+<rect x="195.671875" y="337" width="30.46875" height="18" fill="#6266ae"/>
+<text x="770" y="352" fill="#6266ae">5.9</text>
+<rect x="226.140625" y="337" width="393.859375" height="18" fill="#a27819"/>
+<text x="835" y="352" fill="#a27819">75.7</text>
+<text x="20" y="380">cubic</text>
+<rect x="100" y="365" width="82.3671875" height="18" fill="#176b74"/>
+<text x="640" y="380" fill="#176b74">15.8</text>
+<rect x="182.3671875" y="365" width="23.765625" height="18" fill="#cc562f"/>
+<text x="705" y="380" fill="#cc562f">4.6</text>
+<rect x="206.1328125" y="365" width="22.8515625" height="18" fill="#6266ae"/>
+<text x="770" y="380" fill="#6266ae">4.4</text>
+<rect x="228.984375" y="365" width="391.015625" height="18" fill="#a27819"/>
+<text x="835" y="380" fill="#a27819">75.2</text>
+<text x="20" y="408">sine</text>
+<rect x="100" y="393" width="82.265625" height="18" fill="#176b74"/>
+<text x="640" y="408" fill="#176b74">15.8</text>
+<rect x="182.265625" y="393" width="18.890625" height="18" fill="#cc562f"/>
+<text x="705" y="408" fill="#cc562f">3.6</text>
+<rect x="201.15625" y="393" width="24.4765625" height="18" fill="#6266ae"/>
+<text x="770" y="408" fill="#6266ae">4.7</text>
+<rect x="225.6328125" y="393" width="394.3671875" height="18" fill="#a27819"/>
+<text x="835" y="408" fill="#a27819">75.8</text>
+<text x="20" y="436">hinges</text>
+<rect x="100" y="421" width="75.765625" height="18" fill="#176b74"/>
+<text x="640" y="436" fill="#176b74">14.6</text>
+<rect x="175.765625" y="421" width="24.0703125" height="18" fill="#cc562f"/>
+<text x="705" y="436" fill="#cc562f">4.6</text>
+<rect x="199.8359375" y="421" width="27.421875" height="18" fill="#6266ae"/>
+<text x="770" y="436" fill="#6266ae">5.3</text>
+<rect x="227.2578125" y="421" width="392.7421875" height="18" fill="#a27819"/>
+<text x="835" y="436" fill="#a27819">75.5</text>
+</svg>

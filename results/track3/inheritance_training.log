@@ -1,0 +1,10 @@
+stage_c_fixed 0 validation=0.86396 iid4=0.00586 held12=0.00000
+stage_c 0 validation=0.80899 iid4=0.02734 held12=0.00000
+stage_c 1 validation=0.99609 iid4=0.00977 held12=0.00000
+stage_c_fixed 1 validation=0.75452 iid4=0.06641 held12=0.00586
+stage_c_fixed 2 validation=0.74423 iid4=0.02930 held12=0.00000
+stage_c 2 validation=0.86088 iid4=0.00977 held12=0.00000
+stage_c 3 validation=0.67913 iid4=0.08008 held12=0.00195
+stage_c_fixed 3 validation=0.78128 iid4=0.04492 held12=0.00000
+stage_c_fixed 4 validation=0.67440 iid4=0.08398 held12=0.00195
+stage_c 4 validation=0.80726 iid4=0.03320 held12=0.00000

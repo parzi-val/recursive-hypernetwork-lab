@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="460" font-family="sans-serif" font-size="14">
+<rect width="100%" height="100%" fill="white"/>
+<text x="25" y="30" font-size="18">Hard test MSE by measured CPU latency (µs per batch of 128)</text>
+<path d="M75 380h575" stroke="#dde3e8"/><text x="10" y="385">0.000</text>
+<text x="58" y="410">103</text>
+<path d="M75 316h575" stroke="#dde3e8"/><text x="10" y="321">0.037</text>
+<text x="173" y="410">148</text>
+<path d="M75 252h575" stroke="#dde3e8"/><text x="10" y="257">0.073</text>
+<text x="288" y="410">192</text>
+<path d="M75 188h575" stroke="#dde3e8"/><text x="10" y="193">0.110</text>
+<text x="403" y="410">237</text>
+<path d="M75 124h575" stroke="#dde3e8"/><text x="10" y="129">0.147</text>
+<text x="518" y="410">281</text>
+<path d="M75 60h575" stroke="#dde3e8"/><text x="10" y="65">0.184</text>
+<text x="633" y="410">326</text>
+<polyline points="75.0,75.23809523809524 519.4809151055383,147.62335477297853 650.0,169.00743713776617" stroke="#4b5361" stroke-dasharray="5 4" fill="none"/>
+<text x="680" y="430">Dashed = Pareto frontier</text>
+<text x="680" y="65" fill="#176b74">● oneshot   0.1334</text>
+<circle cx="519.4809151055383" cy="147.62335477297853" r="5" fill="#176b74"><title>oneshot</title></circle>
+<text x="680" y="95" fill="#cc562f">● recursive   0.1211</text>
+<circle cx="650.0" cy="169.00743713776617" r="5" fill="#cc562f"><title>recursive</title></circle>
+<text x="680" y="125" fill="#6266ae">● static   0.1749</text>
+<circle cx="75.0" cy="75.23809523809524" r="5" fill="#6266ae"><title>static</title></circle>
+</svg>

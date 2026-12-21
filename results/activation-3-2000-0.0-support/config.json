@@ -1,0 +1,11 @@
+{
+  "model": "activation",
+  "seed": 3,
+  "steps": 2000,
+  "width": 16,
+  "depth": 4,
+  "device": "cpu",
+  "output_dir": "results",
+  "penalty": 0.0,
+  "support": true
+}
